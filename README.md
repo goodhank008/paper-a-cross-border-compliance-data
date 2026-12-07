@@ -8,8 +8,11 @@ All quantitative readings reported in the manuscript were produced by executing 
 scripts in this package. None is estimated. Every run is deterministic where the script
 is deterministic; the single LLM pilot records its raw responses verbatim. The provision
 inventory was checked against official texts in force as of 2 December 2026 (see the
-revision log in `01_S3_reference_implementation/README.txt`). A persistent repository
-identifier (CSTR/DOI) will be added at the proof stage.
+revision log in `01_S3_reference_implementation/README.txt`).
+
+Repository: https://github.com/goodhank008/paper-a-cross-border-compliance-data
+Permanent DOI: to be assigned via Zenodo archiving of a released tag; GitHub repositories
+do not themselves mint DOIs. Until then, cite the repository URL above with commit 59cf122.
 
 ## Contents
 
