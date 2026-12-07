@@ -1,0 +1,190 @@
+{
+  "full": {
+    "disabled": [],
+    "false_positives": 0,
+    "per_class": {
+      "F1_omission": {
+        "injected": 12,
+        "material": 2,
+        "detected": 0
+      },
+      "F2_version_drift": {
+        "injected": 8,
+        "material": 2,
+        "detected": 2
+      },
+      "F3_misclassification": {
+        "injected": 3,
+        "material": 2,
+        "detected": 2
+      },
+      "F4_equivalence_collapse": {
+        "injected": 4,
+        "material": 4,
+        "detected": 4
+      },
+      "F5_threshold_corruption": {
+        "injected": 8,
+        "material": 1,
+        "detected": 1
+      }
+    },
+    "totals": {
+      "injected": 35,
+      "material": 11,
+      "detected": 9
+    }
+  },
+  "wo_I1": {
+    "disabled": [
+      "I1_version_tag"
+    ],
+    "false_positives": 0,
+    "per_class": {
+      "F1_omission": {
+        "injected": 12,
+        "material": 2,
+        "detected": 0
+      },
+      "F2_version_drift": {
+        "injected": 8,
+        "material": 2,
+        "detected": 2
+      },
+      "F3_misclassification": {
+        "injected": 3,
+        "material": 2,
+        "detected": 2
+      },
+      "F4_equivalence_collapse": {
+        "injected": 4,
+        "material": 4,
+        "detected": 4
+      },
+      "F5_threshold_corruption": {
+        "injected": 8,
+        "material": 1,
+        "detected": 1
+      }
+    },
+    "totals": {
+      "injected": 35,
+      "material": 11,
+      "detected": 9
+    }
+  },
+  "wo_I2": {
+    "disabled": [
+      "I2_partition"
+    ],
+    "false_positives": 0,
+    "per_class": {
+      "F1_omission": {
+        "injected": 12,
+        "material": 2,
+        "detected": 0
+      },
+      "F2_version_drift": {
+        "injected": 8,
+        "material": 2,
+        "detected": 2
+      },
+      "F3_misclassification": {
+        "injected": 3,
+        "material": 2,
+        "detected": 0
+      },
+      "F4_equivalence_collapse": {
+        "injected": 4,
+        "material": 4,
+        "detected": 4
+      },
+      "F5_threshold_corruption": {
+        "injected": 8,
+        "material": 1,
+        "detected": 1
+      }
+    },
+    "totals": {
+      "injected": 35,
+      "material": 11,
+      "detected": 7
+    }
+  },
+  "wo_I3": {
+    "disabled": [
+      "I3_threshold"
+    ],
+    "false_positives": 0,
+    "per_class": {
+      "F1_omission": {
+        "injected": 12,
+        "material": 2,
+        "detected": 0
+      },
+      "F2_version_drift": {
+        "injected": 8,
+        "material": 2,
+        "detected": 2
+      },
+      "F3_misclassification": {
+        "injected": 3,
+        "material": 2,
+        "detected": 2
+      },
+      "F4_equivalence_collapse": {
+        "injected": 4,
+        "material": 4,
+        "detected": 4
+      },
+      "F5_threshold_corruption": {
+        "injected": 8,
+        "material": 1,
+        "detected": 1
+      }
+    },
+    "totals": {
+      "injected": 35,
+      "material": 11,
+      "detected": 9
+    }
+  },
+  "wo_I4": {
+    "disabled": [
+      "I4_jurisdiction_provenance"
+    ],
+    "false_positives": 0,
+    "per_class": {
+      "F1_omission": {
+        "injected": 12,
+        "material": 2,
+        "detected": 0
+      },
+      "F2_version_drift": {
+        "injected": 8,
+        "material": 2,
+        "detected": 2
+      },
+      "F3_misclassification": {
+        "injected": 3,
+        "material": 2,
+        "detected": 2
+      },
+      "F4_equivalence_collapse": {
+        "injected": 4,
+        "material": 4,
+        "detected": 0
+      },
+      "F5_threshold_corruption": {
+        "injected": 8,
+        "material": 1,
+        "detected": 1
+      }
+    },
+    "totals": {
+      "injected": 35,
+      "material": 11,
+      "detected": 5
+    }
+  }
+}

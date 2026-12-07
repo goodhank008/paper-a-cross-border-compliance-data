@@ -1,0 +1,198 @@
+{
+  "rows": [
+    {
+      "fault": "F1_omission",
+      "injected": 12,
+      "material": 2,
+      "detected_baseline": 0,
+      "detected_checker": 0,
+      "missed": [
+        "CN-01",
+        "EU-03"
+      ]
+    },
+    {
+      "fault": "F2_version_drift",
+      "injected": 8,
+      "material": 2,
+      "detected_baseline": 0,
+      "detected_checker": 2,
+      "missed": []
+    },
+    {
+      "fault": "F3_misclassification",
+      "injected": 3,
+      "material": 2,
+      "detected_baseline": 0,
+      "detected_checker": 2,
+      "missed": []
+    },
+    {
+      "fault": "F4_equivalence_collapse",
+      "injected": 4,
+      "material": 4,
+      "detected_baseline": 0,
+      "detected_checker": 4,
+      "missed": []
+    },
+    {
+      "fault": "F5_threshold_corruption",
+      "injected": 8,
+      "material": 1,
+      "detected_baseline": 0,
+      "detected_checker": 1,
+      "missed": []
+    }
+  ],
+  "totals": {
+    "injected": 35,
+    "material": 11,
+    "detected_baseline": 0,
+    "detected_checker": 9
+  },
+  "false_positives": {
+    "baseline": 0,
+    "checker": 0
+  },
+  "clean": {
+    "CN-01": {
+      "route": "standard_contract_or_certification",
+      "obligations": [
+        "pipia",
+        "separate_consent"
+      ],
+      "ns": 233580,
+      "sens": 6800
+    },
+    "CN-02": {
+      "route": "security_assessment",
+      "obligations": [
+        "pipia",
+        "separate_consent"
+      ],
+      "ns": 1200000,
+      "sens": 0
+    },
+    "CN-03": {
+      "route": "security_assessment",
+      "obligations": [
+        "pipia",
+        "separate_consent"
+      ],
+      "ns": 0,
+      "sens": 12000
+    },
+    "CN-04": {
+      "route": "exempt",
+      "obligations": [],
+      "ns": 380,
+      "sens": 0
+    },
+    "CN-05": {
+      "route": "security_assessment",
+      "obligations": [
+        "pipia",
+        "separate_consent"
+      ],
+      "ns": 50000,
+      "sens": 0
+    },
+    "CN-06": {
+      "route": "security_assessment",
+      "obligations": [
+        "pipia",
+        "separate_consent"
+      ],
+      "ns": 20000,
+      "sens": 0
+    },
+    "CN-07": {
+      "route": "exempt",
+      "obligations": [],
+      "ns": 80000,
+      "sens": 0
+    },
+    "CN-08": {
+      "route": "security_assessment",
+      "obligations": [
+        "pipia",
+        "separate_consent"
+      ],
+      "ns": 240000,
+      "sens": 0
+    },
+    "EU-01": {
+      "route": "adequacy_art45",
+      "obligations": [
+        "tia"
+      ],
+      "ns": 240000,
+      "sens": 0
+    },
+    "EU-02": {
+      "route": "safeguards_art46",
+      "obligations": [
+        "tia",
+        "supplementary_measures_if_indicated"
+      ],
+      "ns": 240000,
+      "sens": 0
+    },
+    "EU-03": {
+      "route": "safeguards_art46",
+      "obligations": [
+        "tia",
+        "supplementary_measures_if_indicated",
+        "art9_condition",
+        "dpia"
+      ],
+      "ns": 0,
+      "sens": 6800
+    },
+    "EU-04": {
+      "route": "derogation_art49",
+      "obligations": [
+        "tia"
+      ],
+      "ns": 500,
+      "sens": 0
+    }
+  },
+  "detail": [
+    "F1_omission            CN-01: material=True  standard_contract_or_certification -> security_assessment | baseline=[] checker=[]",
+    "F1_omission            CN-02: material=False security_assessment -> security_assessment | baseline=[] checker=[]",
+    "F1_omission            CN-03: material=False security_assessment -> security_assessment | baseline=[] checker=[]",
+    "F1_omission            CN-04: material=False exempt -> exempt | baseline=[] checker=[]",
+    "F1_omission            CN-05: material=False security_assessment -> security_assessment | baseline=[] checker=[]",
+    "F1_omission            CN-06: material=False security_assessment -> security_assessment | baseline=[] checker=[]",
+    "F1_omission            CN-07: material=False exempt -> exempt | baseline=[] checker=[]",
+    "F1_omission            CN-08: material=False security_assessment -> security_assessment | baseline=[] checker=[]",
+    "F1_omission            EU-01: material=False adequacy_art45 -> adequacy_art45 | baseline=[] checker=[]",
+    "F1_omission            EU-02: material=False safeguards_art46 -> safeguards_art46 | baseline=[] checker=[]",
+    "F1_omission            EU-03: material=True  safeguards_art46 -> safeguards_art46 | baseline=[] checker=[]",
+    "F1_omission            EU-04: material=False derogation_art49 -> derogation_art49 | baseline=[] checker=[]",
+    "F2_version_drift       CN-01: material=True  standard_contract_or_certification -> security_assessment | baseline=[] checker=['I1_version_tag', 'I3_threshold']",
+    "F2_version_drift       CN-02: material=False security_assessment -> security_assessment | baseline=[] checker=['I1_version_tag', 'I3_threshold']",
+    "F2_version_drift       CN-03: material=False security_assessment -> security_assessment | baseline=[] checker=['I1_version_tag', 'I3_threshold']",
+    "F2_version_drift       CN-04: material=False exempt -> exempt | baseline=[] checker=['I1_version_tag', 'I3_threshold']",
+    "F2_version_drift       CN-05: material=False security_assessment -> security_assessment | baseline=[] checker=['I1_version_tag', 'I3_threshold']",
+    "F2_version_drift       CN-06: material=False security_assessment -> security_assessment | baseline=[] checker=['I1_version_tag', 'I3_threshold']",
+    "F2_version_drift       CN-07: material=True  exempt -> security_assessment | baseline=[] checker=['I1_version_tag', 'I3_threshold']",
+    "F2_version_drift       CN-08: material=False security_assessment -> security_assessment | baseline=[] checker=[]",
+    "F3_misclassification   CN-01: material=False standard_contract_or_certification -> standard_contract_or_certification | baseline=[] checker=['I2_partition']",
+    "F3_misclassification   CN-03: material=True  security_assessment -> exempt | baseline=[] checker=['I2_partition']",
+    "F3_misclassification   EU-03: material=True  safeguards_art46 -> safeguards_art46 | baseline=[] checker=['I2_partition']",
+    "F4_equivalence_collapse EU-01: material=True  adequacy_art45 -> security_assessment | baseline=[] checker=['I4_jurisdiction_provenance']",
+    "F4_equivalence_collapse EU-02: material=True  safeguards_art46 -> security_assessment | baseline=[] checker=['I4_jurisdiction_provenance']",
+    "F4_equivalence_collapse EU-03: material=True  safeguards_art46 -> security_assessment | baseline=[] checker=['I4_jurisdiction_provenance']",
+    "F4_equivalence_collapse EU-04: material=True  derogation_art49 -> security_assessment | baseline=[] checker=['I4_jurisdiction_provenance']",
+    "F5_threshold_corruption CN-01: material=True  standard_contract_or_certification -> security_assessment | baseline=[] checker=['I2_partition', 'I3_threshold']",
+    "F5_threshold_corruption CN-02: material=False security_assessment -> security_assessment | baseline=[] checker=['I2_partition', 'I3_threshold']",
+    "F5_threshold_corruption CN-03: material=False security_assessment -> security_assessment | baseline=[] checker=['I2_partition', 'I3_threshold']",
+    "F5_threshold_corruption CN-04: material=False exempt -> exempt | baseline=[] checker=['I2_partition', 'I3_threshold']",
+    "F5_threshold_corruption CN-05: material=False security_assessment -> security_assessment | baseline=[] checker=['I2_partition', 'I3_threshold']",
+    "F5_threshold_corruption CN-06: material=False security_assessment -> security_assessment | baseline=[] checker=['I2_partition', 'I3_threshold']",
+    "F5_threshold_corruption CN-07: material=False exempt -> exempt | baseline=[] checker=['I2_partition', 'I3_threshold']",
+    "F5_threshold_corruption CN-08: material=False security_assessment -> security_assessment | baseline=[] checker=[]"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "rows": [
+    {
+      "fault": "G1_otype_flip",
+      "injected": 12,
+      "material": 0,
+      "detected_baseline": 0,
+      "detected_invariants": 0,
+      "missed_material": []
+    },
+    {
+      "fault": "G2_effective_window_shift",
+      "injected": 12,
+      "material": 0,
+      "detected_baseline": 0,
+      "detected_invariants": 0,
+      "missed_material": []
+    },
+    {
+      "fault": "G3_foreign_provision_cited",
+      "injected": 12,
+      "material": 0,
+      "detected_baseline": 0,
+      "detected_invariants": 0,
+      "missed_material": []
+    },
+    {
+      "fault": "G4_sens_threshold_shift",
+      "injected": 8,
+      "material": 1,
+      "detected_baseline": 0,
+      "detected_invariants": 1,
+      "missed_material": []
+    }
+  ],
+  "totals": {
+    "injected": 44,
+    "material": 1,
+    "detected_invariants": 1
+  }
+}
