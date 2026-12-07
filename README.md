@@ -11,8 +11,9 @@ inventory was checked against official texts in force as of 2 December 2026 (see
 revision log in `01_S3_reference_implementation/README.txt`).
 
 Repository: https://github.com/goodhank008/paper-a-cross-border-compliance-data
-Permanent DOI: to be assigned via Zenodo archiving of a released tag; GitHub repositories
-do not themselves mint DOIs. Until then, cite the repository URL above with commit 59cf122.
+Archived and published on Zenodo: https://zenodo.org/records/24919921
+Permanent DOI: 10.5281/zenodo.24919921 (CC BY 4.0; archived 7 December 2026).
+Please cite the Zenodo DOI rather than the GitHub repository URL.
 
 ## Contents
 

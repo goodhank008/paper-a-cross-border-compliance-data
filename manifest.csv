@@ -1,5 +1,5 @@
 ﻿group,file,bytes,sha256,description
-root,README.md,4455,637e1b1fb4134d3c49fa80808d8b834e0e412f0415ede459f27f9879abe489f1,"Package overview, contents and reproduction instructions"
+root,README.md,4455,0a023bcc7994fb11d4765a45d97dba8e6724256e7047d3733c9f041ab6580b3c,"Package overview, contents and reproduction instructions"
 01_S3_reference_implementation,01_S3_reference_implementation/README.txt,6728,708ca9eaf6173471e0c1d6e21bf2a5b89869d727769c8d4fa07303a5cf26fd80,"S3 scope, revision logs and modelling simplifications"
 01_S3_reference_implementation,01_S3_reference_implementation/results.json,7740,b6b666636e7dd4fc586d681270af082cf7c955828d3019cb6a74732f8fb01c49,Machine-readable output of ri.py (Table 18)
 01_S3_reference_implementation,01_S3_reference_implementation/ri.py,26440,53ac4de6f3f66b98b39433e3b66e45fc5c5fa4edd8df90bc1bd9ff5ffe8cbb8a,Deterministic reference implementation (Modules 1-4) and experiment driver
